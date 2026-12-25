@@ -67,10 +67,10 @@ Date: 2026-12-25
 | 10 | Evo original + `DEVTMPFS` | Evo | only 5 UFS modules | Fastboot in <150 s; no record |
 | 11 | Evo + 41 built-in (attempt4 config) | Evo `dtb-splash` + `dtbo` | `/skip_modules` | Fastboot after ~500 s; logfs/ramdump empty |
 | 12 | Evo original + `DEVTMPFS` | Evo | base + USB (36 modules) | No USB; fastboot in <100 s; no record |
-| 13 | Evo original + `DEVTMPFS` | Evo | UFS chain first (42) + rest (24) | In test; device did not return to USB/fastboot yet |
+| 13 | Evo original + `DEVTMPFS` | Evo | UFS chain first (42) + rest (24) | Returned to fastboot after a long wait (>25 min); no log (logfs empty) |
 
 Files: `logs/evo618/logfs-after-attempt8.img` to
-`logs/evo618/logfs-after-attempt11.img` and
+`logs/evo618/logfs-after-attempt13.img` and
 `logs/evo618/ramdump-after-attempt9-head.img` to
 `ramdump-after-attempt11-head.img` (all without a kernel 6.18.67 record).
 
